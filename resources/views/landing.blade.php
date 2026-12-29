@@ -15,6 +15,7 @@
 
         <link rel="preload" as="image" href="{{ asset($heroImage->path) }}">
         <link rel="stylesheet" href="{{ asset('css/landing.css') }}?v={{ filemtime(public_path('css/landing.css')) }}">
+        @include('partials.vercel-analytics')
     </head>
     <body class="theme-{{ $product['theme'] }}" data-theme="{{ $product['theme'] }}">
         @php
