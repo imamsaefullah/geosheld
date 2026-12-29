@@ -8,6 +8,7 @@
         <meta name="description" content="Masuk ke portal Sanchuan untuk mengelola permintaan penawaran dan pesanan kemasan Anda.">
 
         <link rel="stylesheet" href="{{ asset('css/auth.css') }}?v={{ filemtime(public_path('css/auth.css')) }}">
+        @include('partials.vercel-analytics')
     </head>
     <body>
         <div class="auth-shell">

@@ -21,6 +21,7 @@
                 }
             }
         </style>
+        @include('partials.vercel-analytics')
     </head>
     <body class="min-h-full bg-slate-50 font-sans text-slate-700 antialiased">
         <div class="min-h-screen lg:flex">

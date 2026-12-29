@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'vercel' => [
+        // The /_vercel/insights script is only served on Vercel deployments, where VERCEL=1.
+        'web_analytics' => (bool) env('VERCEL_WEB_ANALYTICS', env('VERCEL', false)),
+    ],
+
 ];

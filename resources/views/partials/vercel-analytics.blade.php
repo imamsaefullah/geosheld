@@ -1,0 +1,6 @@
+@if (config('services.vercel.web_analytics'))
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+@endif
